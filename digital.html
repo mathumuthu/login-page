@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SaaS Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { background-color: #fff; color: #222; transition: background-color 0.3s, color 0.3s; }
+    header { padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; background: #f8f9fa; }
+    header h1 { font-size: 1.5rem; color: #007bff; }
+    nav a { margin-left: 20px; text-decoration: none; color: #333; font-weight: 500; }
+    .toggle-theme { cursor: pointer; background: #007bff; color: #fff; padding: 6px 12px; border-radius: 6px; }
+
+    .hero { text-align: center; padding: 80px 20px; background: linear-gradient(to right, #eef2f3, #fff); }
+    .hero h2 { font-size: 2.5rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.2rem; margin-bottom: 30px; color: #555; }
+    .hero button { padding: 12px 24px; font-size: 1rem; background: #007bff; color: white; border: none; border-radius: 8px; cursor: pointer; }
+
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+    .features, .pricing, .testimonials { display: grid; gap: 30px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); text-align: center; }
+    .card { padding: 20px; border: 1px solid #ddd; border-radius: 10px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+
+    .cta { text-align: center; background: #007bff; color: white; padding: 50px 20px; border-radius: 10px; margin-top: 40px; }
+    .cta h3 { font-size: 1.8rem; margin-bottom: 20px; }
+    .cta button { background: white; color: #007bff; border: none; padding: 10px 20px; border-radius: 6px; font-weight: bold; cursor: pointer; }
+
+    footer { text-align: center; padding: 30px 20px; background: #f1f1f1; margin-top: 60px; }
+    footer p { margin-bottom: 10px; }
+    .social a { margin: 0 10px; color: #333; text-decoration: none; }
+
+    body.dark-mode {
+      background-color: #1a1a1a;
+      color: #f1f1f1;
+    }
+    body.dark-mode header, body.dark-mode footer { background: #222; }
+    body.dark-mode .card, body.dark-mode .hero { background: #2a2a2a; }
+    body.dark-mode nav a, body.dark-mode .social a { color: #ddd; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CloudX</h1>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+      <span class="toggle-theme" onclick="toggleTheme()">Toggle Mode</span>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Launch Your Online Store in Minutes</h2>
+    <p>Simple, fast, and scalable SaaS platform to manage your operations.</p>
+    <button>Get Started Free</button>
+  </section>
+
+  <section id="features">
+    <h2 style="text-align:center; margin-bottom:30px;">Key Features</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Real-time Analytics</h3>
+        <p>Track and analyze performance instantly with our live dashboard.</p>
+      </div>
+      <div class="card">
+        <h3>Team Collaboration</h3>
+        <p>Boost productivity with built-in tools for team workflows.</p>
+      </div>
+      <div class="card">
+        <h3>Cloud Integration</h3>
+        <p>Seamless integration with all your favorite cloud services.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2 style="text-align:center; margin-bottom:30px;">Pricing Plans</h2>
+    <div class="pricing">
+      <div class="card">
+        <h3>Starter</h3>
+        <p><strong>$9/month</strong></p>
+        <p>Basic tools for individuals</p>
+      </div>
+      <div class="card">
+        <h3>Pro</h3>
+        <p><strong>$29/month</strong></p>
+        <p>Advanced tools for small teams</p>
+      </div>
+      <div class="card">
+        <h3>Enterprise</h3>
+        <p><strong>Custom</strong></p>
+        <p>Full solutions for large businesses</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <h2 style="text-align:center; margin-bottom:30px;">What Customers Say</h2>
+    <div class="testimonials">
+      <div class="card">
+        <p>“CloudX simplified our workflow and improved our speed by 50%!”</p>
+        <strong>– Ramesh K.</strong>
+      </div>
+      <div class="card">
+        <p>“The support team is amazing. Highly recommend for startups!”</p>
+        <strong>– Priya M.</strong>
+      </div>
+      <div class="card">
+        <p>“Using CloudX helped scale our operations without headaches.”</p>
+        <strong>– John S.</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <h3>Ready to Elevate Your Business?</h3>
+    <p>Start your 14-day free trial. No credit card required.</p>
+    <button>Start Trial</button>
+  </section>
+
+  <footer>
+    <p>© 2025 CloudX. All rights reserved.</p>
+    <div class="social">
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark-mode');
+    }
+  </script>
+</body>
+</html>
